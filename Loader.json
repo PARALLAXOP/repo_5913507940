@@ -1,0 +1,19 @@
+{
+  "aplikasi": {
+    "G5": {
+      "id": 0,
+      "package": "com.pubg.imobile",
+      "status": "Live",
+      "title": "PUBG INDIA",
+      "version": "4.3.0"
+    }
+  },
+  "loader": {
+    "BGMI": {
+      "gamename": "BGMI",
+      "name": "libbgmi.so",
+      "url": "https://github.com/debbarmatwiphang31-debug/ZENINXOP/releases/download/ZENIN/libbgmi.so",
+      "version": 1
+    }
+  }
+}
